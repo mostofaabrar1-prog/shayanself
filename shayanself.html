@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #0f172a;
+      --bg2: #081127;
+      --card: rgba(255,255,255,0.03);
+      --accent: #7c3aed; /* violet */
+      --glass: rgba(255,255,255,0.04);
+      --text: #e6eef8;
+      --muted: #a8b3c6;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg1),var(--bg2));
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:1000px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:16px;
+      padding:28px;
+      box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+    }
+    .avatar{
+      width:120px;
+      height:120px;
+      border-radius:999px;
+      overflow:hidden;
+      flex:0 0 120px;
+      border:6px solid linear-gradient(45deg,var(--accent),#06b6d4);
+      background:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{margin:0;font-size:28px;letter-spacing:-0.5px}
+    .role{margin-top:6px;color:var(--muted);font-weight:600}
+    .intro{
+      margin-top:18px;
+      padding:18px;
+      border-radius:12px;
+      background:var(--card);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    main{display:grid;grid-template-columns:1fr 340px;gap:22px;margin-top:20px}
+    @media (max-width:900px){main{grid-template-columns:1fr;}.avatar{width:96px;height:96px;flex:0 0 96px}}
+
+    /* Left column */
+    .card{background:var(--glass);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .section{margin-bottom:16px}
+    .section h2{margin:0 0 10px 0;font-size:16px}
+    p{color:var(--muted);line-height:1.55}
+
+    /* Skills */
+    .skills{display:flex;gap:8px;flex-wrap:wrap}
+    .skill{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.03);font-weight:600;color:var(--text);font-size:13px}
+
+    /* Right column */
+    .contact-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+    .contact-list a{display:block;padding:10px;border-radius:10px;text-decoration:none;border:1px solid rgba(255,255,255,0.03);background:transparent;color:var(--text)}
+    .socials{display:flex;gap:10px;margin-top:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .cta{background:linear-gradient(90deg,var(--accent),#06b6d4);color:white}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* small utilities */
+    .tagline{font-size:14px;color:var(--muted)}
+
+    /* decorative header row */
+    .header-meta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-left:auto}
+    .pill{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);font-size:13px;color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="avatar" aria-hidden="true">
+        <!-- REPLACE the src below with your photo filename e.g. "me.jpg" or a full URL -->
+        <img src="https://scontent.fdac152-1.fna.fbcdn.net/v/t39.30808-1/549692413_1319057223340014_7103252429205103716_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGXHvkyeM8sIio3_qZ0wicbTZ7ceQIgqypNntx5AiCrKlNRXvGaYKWCwRHgSQoY60Ow0WX9pcfOeESDgRHUMxwd&_nc_ohc=R8loZRtm69sQ7kNvwFhBMzF&_nc_oc=AdlL8ECmRn77C28X2Wz5iQHqjzwANLUaX5ngLyusn1Ae43iEllKAK_r48aCYvWLTYyY&_nc_zt=24&_nc_ht=scontent.fdac152-1.fna&_nc_gid=0qZQnnR8i6ZHEYisKpkztA&oh=00_Afe0DAA0yJj1I3TilXzU6F2ztCCyykth3Fl_t4O_7AW-dA&oe=68E70D3B" alt="https://scontent.fdac152-1.fna.fbcdn.net/v/t39.30808-1/549692413_1319057223340014_7103252429205103716_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGXHvkyeM8sIio3_qZ0wicbTZ7ceQIgqypNntx5AiCrKlNRXvGaYKWCwRHgSQoY60Ow0WX9pcfOeESDgRHUMxwd&_nc_ohc=R8loZRtm69sQ7kNvwFhBMzF&_nc_oc=AdlL8ECmRn77C28X2Wz5iQHqjzwANLUaX5ngLyusn1Ae43iEllKAK_r48aCYvWLTYyY&_nc_zt=24&_nc_ht=scontent.fdac152-1.fna&_nc_gid=0qZQnnR8i6ZHEYisKpkztA&oh=00_Afe0DAA0yJj1I3TilXzU6F2ztCCyykth3Fl_t4O_7AW-dA&oe=68E70D3B">
+      </div>
+      <div style="flex:1">
+        <h1>Mostofa Abrar Shayan</h1>
+        <div class="role">Student • Gamer • Creator</div>
+        <div class="header-meta" aria-hidden="true">
+          <div class="pill">Based in: Bagerhat, Khulna, Bangladesh</div>
+          <div class="pill">Open to:Collaborations</div>
+        </div>
+
+        <div class="intro">
+          <!-- Replace this short intro — keep it 1-3 lines -->
+          <strong style="display:block;color:var(--text)">Hello — I'm Mostofa Abrar Shayan.</strong>
+          <p class="tagline">I want to be a gamer and creator. I have nothing to say about myself.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN: About, Projects, Skills -->
+      <div>
+        <section class="card section" id="about">
+          <h2>About me</h2>
+          <p>
+            <!-- Replace this paragraph with your biography. Example: "I'm a web developer with 5 years of experience building responsive websites and reels for social media. I specialize in HTML/CSS, JavaScript, and short-form video content." -->
+            I am trying my best with my life to improve myself. This is my first website. You are visiting my best creation.
+          </p>
+        </section>
+
+        <section class="card section" id="projects">
+          <h2>Featured work</h2>
+          <p style="color:var(--muted)">This is my some of creation.</p>
+          <ul style="color:var(--muted);margin:8px 0 0 18px">
+            <li><strong>Cursed Gamerz</strong> — My best team. My team is trying their best to improve their skils.</li>
+            <li><strong>Personal Portfolio</strong> — Responsive site built with HTML/CSS.</li>
+            <li><strong>Video Editor</strong> — I edits videos for me and others. This isn't my profession at all.</li>
+          </ul>
+        </section>
+
+        <section class="card section" id="skills">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">IGL</span>
+            <span class="skill">Video Editing</span>
+            <span class="skill">Lightroom</span>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- RIGHT COLUMN: Contact, Socials, Quick links -->
+      <aside>
+        <div class="card section" id="contact">
+          <h2>Contact</h2>
+          <p style="color:var(--muted)">Available for your any needs.</p>
+          <ul class="contact-list">
+            <li><a href="mailto:mostofaabrar1@gmail.com">mostofaabrar1@gmail.com</a></li>
+            <li><a href="tel:+8801317102802">+8801317102802</a></li>
+            <li><a href="#">Location: Bagerhat, khulna, Bangladesh</a></li>
+          </ul>
+          <div style="margin-top:12px">
+            <a class="btn cta" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <div class="card section" id="socials">
+          <h2>Social</h2>
+          <div class="socials">
+            <!-- Replace # with your profile URLs -->
+            <a class="pill" href="https://www.youtube.com/@bdgamer4349" target="_blank" rel="noopener">YouTube</a>
+            <a class="pill" href="https://www.facebook.com/mostofaabrar.shayan.9" target="_blank" rel="noopener">Facebook</a>
+            <a class="pill" href="https://www.instagram.com/deadheads_17/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Shayan — Built with ❤️</div>
+    </footer>
+  </div>
+
+  <script>
+    // Small niceties: current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Accessibility: keyboard focus for 'contact me' goes to contact area
+    document.querySelector('.cta').addEventListener('click', function(e){
+      e.preventDefault();
+      location.hash = '#contact';
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    });
+  </script>
+</body>
+</html>
